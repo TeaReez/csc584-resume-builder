@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-card">
+        <h2>Student Resume Form</h2>
+        <form action="ResumeController" method="POST">
+            
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="studentId">Student ID:</label>
+            <input type="text" id="studentId" name="studentId" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="programCode">Program Code:</label>
+            <input type="text" id="programCode" name="programCode" required><br><br>
+
+            <label for="careerObjective">Career Objective:</label><br>
+            <textarea id="careerObjective" name="careerObjective" rows="3" cols="40" required></textarea><br><br>
+
+            <label for="cgpa">CGPA:</label>
+            <input type="number" step="0.01" min="0" max="4.00" id="cgpa" name="cgpa" required><br><br>
+
+            <label for="yearsOfExperience">Years of Experience:</label>
+            <input type="number" step="0.5" min="0" id="yearsOfExperience" name="yearsOfExperience" value="0" required><br><br>
+            
+            <label>Technical Skills:</label><br>
+            <input type="checkbox" id="skillJava" name="skills" value="Java">
+            <label for="skillJava">Java</label><br>
+
+            <input type="checkbox" id="skillPython" name="skills" value="Python">
+            <label for="skillPython">Python</label><br>
+
+            <input type="checkbox" id="skillSql" name="skills" value="SQL">
+            <label for="skillSql">SQL</label><br><br>
+            
+            <label>Available for Internship:</label><br>
+            <input type="radio" id="internYes" name="available" value="true" required>
+            <label for="internYes">Yes</label>
+
+            <input type="radio" id="internNo" name="available" value="false">
+            <label for="internNo">No</label><br><br>
+            
+            <input type="hidden" name="securityToken_515" value="6">
+
+            <button type="submit">Submit Resume</button>
+        </form>
+    </div>
+</body>
+</html>
